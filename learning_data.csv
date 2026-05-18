@@ -1,0 +1,19 @@
+intern_id,course_name,rating
+1,Python Basics,5
+1,SQL Basics,3
+1,Machine Learning,4
+2,Python Basics,5
+2,Machine Learning,5
+2,Deep Learning,4
+3,SQL Basics,5
+3,Data Analysis,4
+3,Python Basics,4
+4,Deep Learning,5
+4,Machine Learning,5
+4,NLP Fundamentals,4
+5,Python Basics,3
+5,SQL Basics,5
+5,Data Analysis,5
+6,NLP Fundamentals,5
+6,Machine Learning,4
+6,Deep Learning,5
